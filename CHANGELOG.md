@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.5.10](https://github.com/Soli0222/emoji-bot-gateway/compare/v1.5.9...v1.5.10) (2026-12-06)
+
+
+### バグ修正・依存関係の更新
+
+* **deps:** update docker ghcr.io/soli0222/emoji-renderer to v1.4.16 ([#316](https://github.com/Soli0222/emoji-bot-gateway/issues/316)) ([e9cd631](https://github.com/Soli0222/emoji-bot-gateway/commit/e9cd631e27a975c41a1c5341de75a9f6e5663274))
+* **deps:** update node @types/node to ^26.6.11 ([#317](https://github.com/Soli0222/emoji-bot-gateway/issues/317)) ([18cea06](https://github.com/Soli0222/emoji-bot-gateway/commit/18cea06766b0743c97cd19d7a4b7cfc9b99188d1))
+* **deps:** update node eslint to ^10.16.0 ([#321](https://github.com/Soli0222/emoji-bot-gateway/issues/321)) ([098a790](https://github.com/Soli0222/emoji-bot-gateway/commit/098a7902cd15d4f53a7af66a19c953a9e2b19cc1))
+* **deps:** update node hono to ^4.13.23 ([#320](https://github.com/Soli0222/emoji-bot-gateway/issues/320)) ([42a9062](https://github.com/Soli0222/emoji-bot-gateway/commit/42a9062023b02ab7964b62358c7d41490371984b))
+* **deps:** update node ioredis to ^6.1.1 ([#327](https://github.com/Soli0222/emoji-bot-gateway/issues/327)) ([039a88d](https://github.com/Soli0222/emoji-bot-gateway/commit/039a88d4247658e1bc2a23351aa4138f9c5c1ce3))
+* **deps:** update node misskey-js to v2026.11.1 ([#319](https://github.com/Soli0222/emoji-bot-gateway/issues/319)) ([af5af3b](https://github.com/Soli0222/emoji-bot-gateway/commit/af5af3bb4bbdd8aacd19da970bbd097d56f404e9))
+* **deps:** update node openai to ^7.66.0 ([#308](https://github.com/Soli0222/emoji-bot-gateway/issues/308)) ([581a7bc](https://github.com/Soli0222/emoji-bot-gateway/commit/581a7bced2784c61b98b04a7a17a9aacf29643f9))
+* **deps:** update node pnpm to v12.26.0 ([#323](https://github.com/Soli0222/emoji-bot-gateway/issues/323)) ([baf2111](https://github.com/Soli0222/emoji-bot-gateway/commit/baf2111691098f7dc3f5fc8da652fab69c255bf0))
+* **deps:** update node.js to v26.14.0 ([#322](https://github.com/Soli0222/emoji-bot-gateway/issues/322)) ([f2685c1](https://github.com/Soli0222/emoji-bot-gateway/commit/f2685c159c0a187b7dacdaeca52c9f2879986572))
+* **deps:** update node.js to v26.14.0 ([#324](https://github.com/Soli0222/emoji-bot-gateway/issues/324)) ([4c2c9e6](https://github.com/Soli0222/emoji-bot-gateway/commit/4c2c9e6a7ce85138522536cde26ae454cb6319bc))
+* **deps:** update vitest monorepo to ^5.1.2 ([#315](https://github.com/Soli0222/emoji-bot-gateway/issues/315)) ([74d2737](https://github.com/Soli0222/emoji-bot-gateway/commit/74d27370ed7f9359db10a8ef4e3c7a0fbf9e7704))
+
 ## [1.5.9](https://github.com/Soli0222/emoji-bot-gateway/compare/v1.5.8...v1.5.9) (2026-11-28)
 
 
