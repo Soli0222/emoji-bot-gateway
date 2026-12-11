@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.5.11](https://github.com/Soli0222/emoji-bot-gateway/compare/v1.5.10...v1.5.11) (2026-12-11)
+
+
+### バグ修正・依存関係の更新
+
+* **deps:** update docker ghcr.io/soli0222/emoji-renderer to v1.4.17 ([#329](https://github.com/Soli0222/emoji-bot-gateway/issues/329)) ([a5aedf3](https://github.com/Soli0222/emoji-bot-gateway/commit/a5aedf385786299637fbbe64ba21f90dba47cb20))
+* **deps:** update node hono to ^4.13.24 ([#335](https://github.com/Soli0222/emoji-bot-gateway/issues/335)) ([9fb2eb9](https://github.com/Soli0222/emoji-bot-gateway/commit/9fb2eb97ec3b105e58f2b9580f53dcf785cbfb5b))
+* **deps:** update node openai to ^7.69.0 ([#326](https://github.com/Soli0222/emoji-bot-gateway/issues/326)) ([79f1b5d](https://github.com/Soli0222/emoji-bot-gateway/commit/79f1b5d1d33a6a4dd1c3d4093278e5149ab5aeb3))
+* **deps:** update node openai to ^7.71.0 ([#331](https://github.com/Soli0222/emoji-bot-gateway/issues/331)) ([6ac7a6f](https://github.com/Soli0222/emoji-bot-gateway/commit/6ac7a6f0b1f8e8a5ec7f0b9c2a8be9239b51862e))
+* **deps:** update node pnpm to v12.27.0 ([#332](https://github.com/Soli0222/emoji-bot-gateway/issues/332)) ([207d4c4](https://github.com/Soli0222/emoji-bot-gateway/commit/207d4c4341aae7419543ff169df501537810201e))
+* **deps:** update node.js to v26.15.0 ([#333](https://github.com/Soli0222/emoji-bot-gateway/issues/333)) ([5203000](https://github.com/Soli0222/emoji-bot-gateway/commit/520300033a8495d34f513534f5aedc5cb3d944a9))
+* **deps:** update node.js to v26.15.0 ([#334](https://github.com/Soli0222/emoji-bot-gateway/issues/334)) ([a6504d8](https://github.com/Soli0222/emoji-bot-gateway/commit/a6504d83bcbd4e7ffe99b7dab43a6c80cc0f219d))
+
 ## [1.5.10](https://github.com/Soli0222/emoji-bot-gateway/compare/v1.5.9...v1.5.10) (2026-12-06)
 
 
