@@ -186,7 +186,7 @@ importers:
   .:
     dependencies:
       '@hono/node-server':
-        specifier: ^2.1.12
+        specifier: ^2.1.13
         version: 2.1.13(hono@4.13.27)
       hono:
         specifier: ^4.13.27
