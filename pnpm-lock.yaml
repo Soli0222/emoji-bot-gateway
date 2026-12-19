@@ -198,8 +198,8 @@ importers:
         specifier: 2026.12.0
         version: 2026.12.0
       openai:
-        specifier: ^7.71.0
-        version: 7.71.0(zod@4.6.7)
+        specifier: ^7.76.0
+        version: 7.77.0(zod@4.6.7)
       pino:
         specifier: ^10.4.0
         version: 10.4.0
@@ -1085,8 +1085,8 @@ packages:
   once@1.4.0:
     resolution: {integrity: sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==}
 
-  openai@7.71.0:
-    resolution: {integrity: sha512-kvKhj1q0VhpW+hL4ABELLvOrneaWuBQ16gtj+BvjMwz7vSWneZIwoR1Dhah/eEM7wtt9UuoiD6+BoV3tJbG8CA==}
+  openai@7.77.0:
+    resolution: {integrity: sha512-+AIX9mYIEaI8aFPf7F9CMKgPUuvMYz1GknTiNb37+gXYrXy7R1eKCCKzGayFoFNnpqYIqhmMW0t2X4qI1+DDTQ==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -2115,7 +2115,7 @@ snapshots:
     dependencies:
       wrappy: 1.0.2
 
-  openai@7.71.0(zod@4.6.7):
+  openai@7.77.0(zod@4.6.7):
     optionalDependencies:
       zod: 4.6.7
 
