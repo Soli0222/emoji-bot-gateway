@@ -187,10 +187,10 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.1.13
-        version: 2.1.13(hono@5.0.3)
+        version: 2.1.13(hono@5.0.5)
       hono:
-        specifier: ^5.0.3
-        version: 5.0.3
+        specifier: ^5.0.4
+        version: 5.0.5
       ioredis:
         specifier: ^6.2.0
         version: 6.2.0
@@ -915,8 +915,8 @@ packages:
   help-me@5.0.0:
     resolution: {integrity: sha512-7xgomUX6ADmcYzFik0HzAxh/73YlKR9bmFzf51CZwR+b6YtzU2m0u49hQCqV6SvlqIqsaxovfwdvbnsw3b/zpg==}
 
-  hono@5.0.3:
-    resolution: {integrity: sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==}
+  hono@5.0.5:
+    resolution: {integrity: sha512-mvf36xYOsOlniL5LK7y1wyFKoF3YjoMDn82/IXNgTsYy9XXkpgr3/sfasrgo+ezNMwFjdS9uTOIjiHvtSztumw==}
     engines: {node: '>=22.12.0'}
 
   hookified@1.15.1:
@@ -1542,9 +1542,9 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@hono/node-server@2.1.13(hono@5.0.3)':
+  '@hono/node-server@2.1.13(hono@5.0.5)':
     dependencies:
-      hono: 5.0.3
+      hono: 5.0.5
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -1985,7 +1985,7 @@ snapshots:
 
   help-me@5.0.0: {}
 
-  hono@5.0.3: {}
+  hono@5.0.5: {}
 
   hookified@1.15.1: {}
 
