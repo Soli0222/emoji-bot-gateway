@@ -189,7 +189,7 @@ importers:
         specifier: ^2.1.13
         version: 2.1.13(hono@5.0.5)
       hono:
-        specifier: ^5.0.4
+        specifier: ^5.0.5
         version: 5.0.5
       ioredis:
         specifier: ^6.2.0
