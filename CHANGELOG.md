@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.5.13](https://github.com/Soli0222/emoji-bot-gateway/compare/v1.5.12...v1.5.13) (2026-12-26)
+
+
+### バグ修正・依存関係の更新
+
+* **deps:** update node hono to ^5.0.4 ([#363](https://github.com/Soli0222/emoji-bot-gateway/issues/363)) ([242815e](https://github.com/Soli0222/emoji-bot-gateway/commit/242815e04360860191e7045f04335ed841b92dc4))
+* **deps:** update node hono to ^5.0.5 ([#365](https://github.com/Soli0222/emoji-bot-gateway/issues/365)) ([26fedab](https://github.com/Soli0222/emoji-bot-gateway/commit/26fedab2a004d9bfc93fcd4472ae375b36cd889a))
+* **deps:** update node hono to v5 ([#338](https://github.com/Soli0222/emoji-bot-gateway/issues/338)) ([c724ac5](https://github.com/Soli0222/emoji-bot-gateway/commit/c724ac586ef313504642ffef2cc1d1479f26ec58))
+* **deps:** update node openai to ^7.77.0 ([#357](https://github.com/Soli0222/emoji-bot-gateway/issues/357)) ([0073ad2](https://github.com/Soli0222/emoji-bot-gateway/commit/0073ad28edd8326d98dc43b2cc3263ca2f7afb0c))
+* **deps:** update node openai to ^7.79.0 ([#361](https://github.com/Soli0222/emoji-bot-gateway/issues/361)) ([ed39af2](https://github.com/Soli0222/emoji-bot-gateway/commit/ed39af27ee8bc2b836a1bd6a9616bdbe25e68334))
+* **deps:** update node openai to ^7.80.0 ([#362](https://github.com/Soli0222/emoji-bot-gateway/issues/362)) ([86ffd08](https://github.com/Soli0222/emoji-bot-gateway/commit/86ffd08750ea1656dfd5e6c2e12d672fb9c1c02b))
+* **deps:** update node pnpm to v12.30.1 ([#358](https://github.com/Soli0222/emoji-bot-gateway/issues/358)) ([49bd19e](https://github.com/Soli0222/emoji-bot-gateway/commit/49bd19e02dc63baa71983239e335f571730d072f))
+* **deps:** update node typescript-eslint to ^8.76.0 ([#352](https://github.com/Soli0222/emoji-bot-gateway/issues/352)) ([e753c95](https://github.com/Soli0222/emoji-bot-gateway/commit/e753c95bc97dc40fb39adaa4b679c88c58e1345c))
+* **deps:** update node typescript-eslint to ^8.77.0 ([#364](https://github.com/Soli0222/emoji-bot-gateway/issues/364)) ([0c43259](https://github.com/Soli0222/emoji-bot-gateway/commit/0c43259a4d4223fd7808655f06deccd8694d2c2f))
+
 ## [1.5.12](https://github.com/Soli0222/emoji-bot-gateway/compare/v1.5.11...v1.5.12) (2026-12-19)
 
 
