@@ -1,0 +1,6 @@
+{
+  "entry": ["src/**/*.test.ts"],
+  "project": ["src/**/*.ts"],
+  // Pino loads the development transport by name.
+  "ignoreDependencies": ["pino-pretty"],
+}

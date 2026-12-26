@@ -13,7 +13,7 @@ export interface ConversationState {
   originalText: string;
 }
 
-export interface ConfirmingStateMatcher {
+interface ConfirmingStateMatcher {
   status: 'confirming';
   replyToId: string;
   fileId: string;
