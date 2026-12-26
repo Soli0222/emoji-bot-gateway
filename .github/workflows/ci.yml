@@ -28,6 +28,9 @@ jobs:
       - name: Lint
         run: pnpm lint
 
+      - name: Check tooling format and unused code
+        run: pnpm format:check && pnpm knip
+
       - name: Type check
         run: pnpm typecheck
 

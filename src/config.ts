@@ -42,5 +42,3 @@ function loadConfig() {
 }
 
 export const config = loadConfig();
-
-export type Config = z.infer<typeof envSchema>;
