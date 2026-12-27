@@ -93,3 +93,26 @@ Secret Name
 {{- printf "%s-secret" (include "emoji-bot-gateway.fullname" .) }}
 {{- end }}
 {{- end }}
+
+{{- define "emoji-bot-gateway.valkeySecretRef" -}}
+secretKeyRef:
+  {{- if and (not .Values.valkey.enabled) .Values.externalValkey.existingSecret }}
+  name: {{ .Values.externalValkey.existingSecret | quote }}
+  key: {{ .Values.externalValkey.existingSecretKey | quote }}
+  {{- else }}
+  name: {{ include "emoji-bot-gateway.secretName" . | quote }}
+  key: valkey-password
+  optional: {{ not (and .Values.valkey.enabled .Values.valkey.authRequired) }}
+  {{- end }}
+{{- end }}
+
+{{- define "emoji-bot-gateway.valkeyPing" -}}
+command:
+  - /bin/sh
+  - -ec
+  - |
+    if [ -n "${VALKEY_PASSWORD:-}" ]; then
+      export REDISCLI_AUTH="$VALKEY_PASSWORD"
+    fi
+    [ "$(valkey-cli --raw ping)" = PONG ]
+{{- end }}

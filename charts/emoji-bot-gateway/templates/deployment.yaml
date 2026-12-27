@@ -18,12 +18,14 @@ spec:
       {{- end }}
       labels:
         {{- include "emoji-bot-gateway.selectorLabels" . | nindent 8 }}
+        app.kubernetes.io/component: gateway
     spec:
       {{- with .Values.imagePullSecrets }}
       imagePullSecrets:
         {{- toYaml . | nindent 8 }}
       {{- end }}
       serviceAccountName: {{ include "emoji-bot-gateway.serviceAccountName" . }}
+      automountServiceAccountToken: {{ .Values.automountServiceAccountToken }}
       securityContext:
         {{- toYaml .Values.podSecurityContext | nindent 8 }}
       containers:
@@ -52,10 +54,7 @@ spec:
               value: {{ include "emoji-bot-gateway.valkey.port" . | quote }}
             - name: VALKEY_PASSWORD
               valueFrom:
-                secretKeyRef:
-                  name: {{ include "emoji-bot-gateway.secretName" . }}
-                  key: valkey-password
-                  optional: true
+                {{- include "emoji-bot-gateway.valkeySecretRef" . | nindent 16 }}
             - name: OPENAI_API_KEY
               valueFrom:
                 secretKeyRef:
