@@ -1,14 +1,19 @@
 # emoji-bot-gateway
 
-![Version: 0.1.7](https://img.shields.io/badge/Version-0.1.7-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.3.0](https://img.shields.io/badge/AppVersion-1.3.0-informational?style=flat-square)
+![Version: 0.3.0](https://img.shields.io/badge/Version-0.3.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.5.13](https://img.shields.io/badge/AppVersion-1.5.13-informational?style=flat-square)
 
 A Helm chart for Emoji Bot Gateway - Misskey Streaming API based emoji generation bot
+
+## Source Code
+
+* <https://github.com/Soli0222/emoji-bot-gateway>
 
 ## Values
 
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
 | affinity | object | `{}` |  |
+| automountServiceAccountToken | bool | `false` |  |
 | config.existingSecret | string | `""` |  |
 | config.logLevel | string | `"info"` |  |
 | config.misskeyHost | string | `"misskey.example.com"` |  |
@@ -21,6 +26,8 @@ A Helm chart for Emoji Bot Gateway - Misskey Streaming API based emoji generatio
 | config.rendererBaseUrl | string | `"http://emoji-renderer:8109"` |  |
 | config.stateTtlSeconds | int | `600` |  |
 | config.valkeyPassword | string | `""` |  |
+| externalValkey.existingSecret | string | `""` |  |
+| externalValkey.existingSecretKey | string | `"valkey-password"` |  |
 | externalValkey.host | string | `""` |  |
 | externalValkey.password | string | `""` |  |
 | externalValkey.port | int | `6379` |  |
@@ -44,19 +51,26 @@ A Helm chart for Emoji Bot Gateway - Misskey Streaming API based emoji generatio
 | nameOverride | string | `""` |  |
 | nodeSelector | object | `{}` |  |
 | podAnnotations | object | `{}` |  |
-| podSecurityContext | object | `{}` |  |
+| podSecurityContext.runAsGroup | int | `1001` |  |
+| podSecurityContext.runAsNonRoot | bool | `true` |  |
+| podSecurityContext.runAsUser | int | `1001` |  |
+| podSecurityContext.seccompProfile.type | string | `"RuntimeDefault"` |  |
 | resources | object | `{}` |  |
-| securityContext | object | `{}` |  |
+| securityContext.allowPrivilegeEscalation | bool | `false` |  |
+| securityContext.capabilities.drop[0] | string | `"ALL"` |  |
+| securityContext.readOnlyRootFilesystem | bool | `true` |  |
 | service.port | int | `3000` |  |
 | service.type | string | `"ClusterIP"` |  |
 | serviceAccount.annotations | object | `{}` |  |
 | serviceAccount.create | bool | `true` |  |
 | serviceAccount.name | string | `""` |  |
 | tolerations | list | `[]` |  |
+| valkey.authRequired | bool | `false` |  |
 | valkey.enabled | bool | `true` |  |
 | valkey.image.pullPolicy | string | `"IfNotPresent"` |  |
 | valkey.image.repository | string | `"valkey/valkey"` |  |
 | valkey.image.tag | string | `"9.1.0-alpine3.23"` |  |
+| valkey.networkPolicy.enabled | bool | `true` |  |
 | valkey.persistence.accessMode | string | `"ReadWriteOnce"` |  |
 | valkey.persistence.enabled | bool | `true` |  |
 | valkey.persistence.size | string | `"1Gi"` |  |

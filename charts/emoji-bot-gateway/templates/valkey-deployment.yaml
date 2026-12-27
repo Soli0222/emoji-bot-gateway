@@ -8,37 +8,71 @@ metadata:
     app.kubernetes.io/component: valkey
 spec:
   replicas: 1
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
       {{- include "emoji-bot-gateway.selectorLabels" . | nindent 6 }}
       app.kubernetes.io/component: valkey
   template:
     metadata:
+      annotations:
+        checksum/secret: {{ include (print $.Template.BasePath "/secret.yaml") . | sha256sum }}
       labels:
         {{- include "emoji-bot-gateway.selectorLabels" . | nindent 8 }}
         app.kubernetes.io/component: valkey
     spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 999
+        runAsGroup: 1000
+        fsGroup: 1000
+        fsGroupChangePolicy: OnRootMismatch
+        seccompProfile:
+          type: RuntimeDefault
       containers:
         - name: valkey
           image: "{{ .Values.valkey.image.repository }}:{{ .Values.valkey.image.tag }}"
           imagePullPolicy: {{ .Values.valkey.image.pullPolicy }}
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+          command: ["/bin/sh", "-ec"]
+          args:
+            - |
+              if [ -n "${VALKEY_PASSWORD:-}" ]; then
+                umask 077
+                printf '%s' "$VALKEY_PASSWORD" | sha256sum | {
+                  read -r digest _
+                  printf 'user default on #%s ~* &* +@all\n' "$digest"
+                } > /tmp/valkey-users.acl
+                exec docker-entrypoint.sh valkey-server --aclfile /tmp/valkey-users.acl
+              fi
+              {{- if .Values.valkey.authRequired }}
+              echo >&2 "Valkey authentication requires a non-empty password"
+              exit 1
+              {{- else }}
+              exec docker-entrypoint.sh valkey-server
+              {{- end }}
+          env:
+            - name: VALKEY_PASSWORD
+              valueFrom:
+                {{- include "emoji-bot-gateway.valkeySecretRef" . | nindent 16 }}
           ports:
             - name: valkey
               containerPort: 6379
               protocol: TCP
           livenessProbe:
             exec:
-              command:
-                - valkey-cli
-                - ping
+              {{- include "emoji-bot-gateway.valkeyPing" . | nindent 14 }}
             initialDelaySeconds: 10
             periodSeconds: 10
             timeoutSeconds: 5
           readinessProbe:
             exec:
-              command:
-                - valkey-cli
-                - ping
+              {{- include "emoji-bot-gateway.valkeyPing" . | nindent 14 }}
             initialDelaySeconds: 5
             periodSeconds: 5
             timeoutSeconds: 5

@@ -1,0 +1,22 @@
+{{- if and .Values.valkey.enabled .Values.valkey.networkPolicy.enabled }}
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ include "emoji-bot-gateway.fullname" . }}-valkey
+spec:
+  podSelector:
+    matchLabels:
+      {{- include "emoji-bot-gateway.selectorLabels" . | nindent 6 }}
+      app.kubernetes.io/component: valkey
+  policyTypes:
+    - Ingress
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels:
+              {{- include "emoji-bot-gateway.selectorLabels" . | nindent 14 }}
+              app.kubernetes.io/component: gateway
+      ports:
+        - port: valkey
+          protocol: TCP
+{{- end }}

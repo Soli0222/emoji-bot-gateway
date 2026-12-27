@@ -56,6 +56,12 @@ cp .env.example .env
 docker compose up -d
 ```
 
+## Helm での Valkey 設定
+
+- 同梱 Valkey に認証を要求するには、`config.existingSecret` の Secret に `valkey-password` キーを追加し、`valkey.authRequired: true` を設定します。このキーは gateway と Valkey の両方が参照します。既存のパスワードなし環境は引き続き起動します。既定の NetworkPolicy を適用できる CNI では、同梱 Valkey に接続できる Pod を同じリリースの gateway に限定します。
+- 外部 Valkey を使用する場合は `valkey.enabled: false` と `externalValkey.host` を設定します。パスワードは `config.existingSecret` の `valkey-password`、または `externalValkey.existingSecret` と `externalValkey.existingSecretKey` で指定した別の Secret から読み込めます。外部 Valkey の認証とネットワーク制御は外部側で設定してください。
+- 既存 Secret の更新後は、参照する Pod を再起動してください。同梱 Valkey をアップグレードする場合は、事前に PVC の `/data` が UID 999、GID 1000 で読み書きできることを確認してください。同梱 Valkey は単一レプリカで置き換えるため、一時的に接続が切れます。
+
 ## 環境変数
 
 | 変数名 | 説明 | デフォルト |
