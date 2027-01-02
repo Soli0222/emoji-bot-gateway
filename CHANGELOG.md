@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.5.14](https://github.com/Soli0222/emoji-bot-gateway/compare/v1.5.13...v1.5.14) (2027-01-02)
+
+
+### バグ修正・依存関係の更新
+
+* **deps:** update docker ghcr.io/soli0222/emoji-renderer to v1.4.20 ([#376](https://github.com/Soli0222/emoji-bot-gateway/issues/376)) ([af44992](https://github.com/Soli0222/emoji-bot-gateway/commit/af44992c9060e4f8597844050f8405198db872ff))
+* **deps:** update node @hono/node-server to ^2.2.0 ([#377](https://github.com/Soli0222/emoji-bot-gateway/issues/377)) ([42a0322](https://github.com/Soli0222/emoji-bot-gateway/commit/42a0322de2137ec0996913588a0ad4167be94e1c))
+* **deps:** update node hono to ^5.0.6 ([#379](https://github.com/Soli0222/emoji-bot-gateway/issues/379)) ([692baf4](https://github.com/Soli0222/emoji-bot-gateway/commit/692baf4c6abc79ef8e32cfa0d3ca41390be8de34))
+* **deps:** update node knip to v6.59.0 ([#382](https://github.com/Soli0222/emoji-bot-gateway/issues/382)) ([1b3eeec](https://github.com/Soli0222/emoji-bot-gateway/commit/1b3eeec633f1b4c7487c126b82294f5a81ed943a))
+* **deps:** update node misskey-js to v2026.12.1 ([#381](https://github.com/Soli0222/emoji-bot-gateway/issues/381)) ([fa1897a](https://github.com/Soli0222/emoji-bot-gateway/commit/fa1897a8d44d448007fddb40eafaa606c11da4f2))
+* **deps:** update node openai to ^7.82.1 ([#366](https://github.com/Soli0222/emoji-bot-gateway/issues/366)) ([1fc2779](https://github.com/Soli0222/emoji-bot-gateway/commit/1fc2779e1758c8acd6a0c5c6b6c3007e4348aef7))
+* **deps:** update node pnpm to v12.31.0 ([#378](https://github.com/Soli0222/emoji-bot-gateway/issues/378)) ([e8b0bd9](https://github.com/Soli0222/emoji-bot-gateway/commit/e8b0bd9b155f89be29ed92d5ad46b5089f7c8ed8))
+* **deps:** update node tsx to ^4.23.18 ([#385](https://github.com/Soli0222/emoji-bot-gateway/issues/385)) ([beb5798](https://github.com/Soli0222/emoji-bot-gateway/commit/beb57987f156e5e4204a0963547c1c4344ec8721))
+* **deps:** update node typescript-eslint to ^8.79.0 ([#384](https://github.com/Soli0222/emoji-bot-gateway/issues/384)) ([2984b97](https://github.com/Soli0222/emoji-bot-gateway/commit/2984b975327a72002fe834478a985dd4194ef3ad))
+* harden gateway and bundled Valkey deployments ([#373](https://github.com/Soli0222/emoji-bot-gateway/issues/373)) ([70f6264](https://github.com/Soli0222/emoji-bot-gateway/commit/70f626475fd585f2b1eaa9049f890bfef25c7370))
+
 ## [1.5.13](https://github.com/Soli0222/emoji-bot-gateway/compare/v1.5.12...v1.5.13) (2026-12-26)
 
 
